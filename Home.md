@@ -1,0 +1,2 @@
+Welcome to the WebSocketSample wiki!
+Android web socket sample app. After app open, it will get a list and show on recycleview. Then user pass the connect button, connection is open. User write something like 1-foo. App find the id which message has "1" and update the name to "foo"
